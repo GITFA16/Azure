@@ -1,0 +1,5 @@
+Status: Running 
+Public IP address: 20.199.169.144 
+Private IP address: 10.160.1.4 
+Virtual network/subnet: vnet-smarthome/default 
+OS: Ubuntu 24.04 
